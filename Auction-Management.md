@@ -1,1 +1,0 @@
-1.This Repository contains systematic and sophisticated Program of Auction Management Using Objective Oriented Programming using C++.
